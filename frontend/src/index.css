@@ -1,0 +1,245 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap');
+
+/* Cabinet Grotesk via Fontshare CDN */
+@import url('https://api.fontshare.com/v2/css?f[]=cabinet-grotesk@400,500,600,700,800,900&display=swap');
+
+:root {
+    --enr-primary: #0A2540;
+    --enr-secondary: #E53935;
+    --enr-bg: #F8F9FA;
+    --enr-surface: #FFFFFF;
+    --enr-text: #1A1A1A;
+    --enr-text-muted: #5C5C5C;
+    --enr-border: #E2E8F0;
+}
+
+body {
+    margin: 0;
+    font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--enr-bg);
+    color: var(--enr-text);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.font-heading {
+    font-family: 'Cabinet Grotesk', 'IBM Plex Sans', sans-serif;
+    letter-spacing: -0.02em;
+}
+
+code {
+    font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New', monospace;
+}
+
+@layer base {
+    :root {
+        --background: 210 17% 98%;
+        --foreground: 0 0% 10%;
+        --card: 0 0% 100%;
+        --card-foreground: 0 0% 10%;
+        --popover: 0 0% 100%;
+        --popover-foreground: 0 0% 10%;
+        --primary: 211 73% 15%;
+        --primary-foreground: 0 0% 100%;
+        --secondary: 210 17% 96%;
+        --secondary-foreground: 211 73% 15%;
+        --muted: 210 17% 96%;
+        --muted-foreground: 0 0% 36%;
+        --accent: 210 17% 96%;
+        --accent-foreground: 211 73% 15%;
+        --destructive: 1 75% 56%;
+        --destructive-foreground: 0 0% 100%;
+        --border: 210 17% 91%;
+        --input: 210 17% 91%;
+        --ring: 211 73% 15%;
+        --radius: 0.125rem;
+    }
+}
+
+@layer base {
+    * {
+        @apply border-border;
+    }
+    body {
+        @apply bg-background text-foreground;
+    }
+}
+
+/* Custom utility classes */
+.enr-card {
+    background: var(--enr-surface);
+    border: 1px solid var(--enr-border);
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.enr-card:hover {
+    box-shadow: 0 8px 24px -8px rgba(10, 37, 64, 0.12);
+    transform: translateY(-1px);
+}
+
+.enr-kbd {
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--enr-text-muted);
+    font-weight: 600;
+}
+
+.enr-divider-thick {
+    border-left: 4px solid var(--enr-secondary);
+    padding-left: 1rem;
+}
+
+/* Sidebar active link */
+.sidebar-link {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.75rem 1rem;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--enr-text-muted);
+    border-left: 3px solid transparent;
+    transition: all 0.18s ease;
+    text-decoration: none;
+}
+
+.sidebar-link:hover {
+    background: rgba(10, 37, 64, 0.04);
+    color: var(--enr-primary);
+}
+
+.sidebar-link.active {
+    background: rgba(10, 37, 64, 0.06);
+    color: var(--enr-primary);
+    border-left-color: var(--enr-secondary);
+    font-weight: 600;
+}
+
+/* Marquee for brand strip */
+.brand-strip {
+    background: var(--enr-primary);
+    color: #fff;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+/* Page entrance */
+.page-fade {
+    animation: pageFade 0.35s ease-out;
+}
+
+@keyframes pageFade {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Sharp inputs and buttons */
+.btn-primary {
+    background: var(--enr-primary);
+    color: #fff;
+    border: 1px solid var(--enr-primary);
+    padding: 0.625rem 1.25rem;
+    font-weight: 600;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-primary:hover:not(:disabled) {
+    background: #07192C;
+    border-color: #07192C;
+}
+
+.btn-primary:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.btn-outline {
+    background: transparent;
+    color: var(--enr-primary);
+    border: 1px solid var(--enr-border);
+    padding: 0.625rem 1.25rem;
+    font-weight: 500;
+    font-size: 14px;
+    transition: all 0.2s ease;
+    cursor: pointer;
+}
+
+.btn-outline:hover {
+    border-color: var(--enr-primary);
+    background: rgba(10, 37, 64, 0.04);
+}
+
+/* Empty state */
+.empty-state {
+    border: 1.5px dashed var(--enr-border);
+    background: #fafbfc;
+}
+
+/* Markdown report style */
+.report-content h1 {
+    font-family: 'Cabinet Grotesk', sans-serif;
+    font-size: 1.75rem;
+    color: var(--enr-primary);
+    font-weight: 700;
+    margin: 1.5rem 0 1rem;
+    letter-spacing: -0.02em;
+}
+
+.report-content h2 {
+    font-family: 'Cabinet Grotesk', sans-serif;
+    font-size: 1.25rem;
+    color: var(--enr-primary);
+    font-weight: 600;
+    margin: 1.5rem 0 0.75rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--enr-border);
+}
+
+.report-content h3 {
+    font-family: 'Cabinet Grotesk', sans-serif;
+    font-size: 1.05rem;
+    color: var(--enr-secondary);
+    font-weight: 600;
+    margin: 1rem 0 0.5rem;
+}
+
+.report-content p {
+    margin: 0.5rem 0;
+    line-height: 1.65;
+    color: var(--enr-text);
+}
+
+.report-content ul,
+.report-content ol {
+    margin: 0.5rem 0 0.75rem 1.5rem;
+}
+
+.report-content li {
+    margin: 0.25rem 0;
+    line-height: 1.6;
+}
+
+.report-content strong {
+    color: var(--enr-primary);
+    font-weight: 600;
+}
+
+@layer base {
+    [data-debug-wrapper="true"] {
+        display: contents !important;
+    }
+}

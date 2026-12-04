@@ -1,0 +1,108 @@
+{
+  "theme": "light",
+  "archetype": "4 (Swiss & High-Contrast)",
+  "brand": {
+    "name": "E&R Eğitim ve Yönetim Danışmanlığı",
+    "tagline": "Bilgiyi Davranışa Dönüştürüyoruz",
+    "values": [
+      "Güvenilirlik",
+      "Şeffaflık",
+      "Sürdürülebilirlik",
+      "Uygulanabilirlik",
+      "Ölçülebilirlik",
+      "Evrensellik içinde yerellik",
+      "Samimiyet"
+    ]
+  },
+  "colors": {
+    "primary": "#0A2540",
+    "secondary": "#E53935",
+    "background": "#F8F9FA",
+    "surface": "#FFFFFF",
+    "text_primary": "#1A1A1A",
+    "text_secondary": "#5C5C5C",
+    "border": "#E2E8F0"
+  },
+  "typography": {
+    "heading_font": "Cabinet Grotesk",
+    "body_font": "IBM Plex Sans",
+    "hierarchy": {
+      "h1": "text-4xl sm:text-5xl font-bold tracking-tight text-[#0A2540]",
+      "h2": "text-2xl sm:text-3xl font-semibold tracking-tight text-[#0A2540]",
+      "h3": "text-xl sm:text-2xl font-medium tracking-tight",
+      "body": "text-base font-normal leading-relaxed text-[#5C5C5C]",
+      "label": "text-xs font-semibold uppercase tracking-[0.2em] text-[#5C5C5C]"
+    }
+  },
+  "layout_and_spacing": {
+    "grid_system_marketing": "grid-cols-1 md:grid-cols-8 lg:grid-cols-12 gap-8",
+    "grid_system_dashboard": "grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-6",
+    "spacing_scale": "p-6 or p-8 for cards; py-12 for sections",
+    "corners": "rounded-none or max rounded-sm (2px) to match Swiss Brutalist / High-Contrast authority",
+    "borders": "1px solid border-[#E2E8F0]"
+  },
+  "components": {
+    "buttons": "Flat, sharp edges, pure primary color bg, white text, hover:bg-[#07192C], hover:text-white, no rounded corners",
+    "cards": "bg-white border border-[#E2E8F0] shadow-sm, hover:shadow-md transition-shadow",
+    "tables": "Dense, crisp lines. Table header uppercase tracking-wider. Action columns right-aligned. Subtext under primary column.",
+    "inputs": "Flat, sharp borders, focus:ring-2 focus:ring-[#0A2540] focus:border-transparent",
+    "navigation": "Sidebar or top nav with glassmorphism or solid white, strict visual hierarchy. Active states marked with a thick left or bottom border.",
+    "file_upload": "Dashed border area, minimal icon, drag-and-drop zone with hover states"
+  },
+  "motion": {
+    "hover": "Subtle -translate-y-[1px] on cards, color transitions duration-200 ease-in-out",
+    "entrance": "Fade in and slight slide up (opacity: 0, y: 10 to opacity: 1, y: 0)"
+  },
+  "icons": {
+    "library": "lucide-react",
+    "style": "Clean, line-based, 1.5px stroke width"
+  },
+  "images": {
+    "hero_backgrounds": [
+      {
+        "url": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwxfHxjb3Jwb3JhdGUlMjB0cmFpbmluZyUyMHdvcmtzaG9wfGVufDB8fHx8MTc4MDY1NDQ0NHww&ixlib=rb-4.1.0&q=85",
+        "category": "training_cover",
+        "description": "Corporate training presentation"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1524178232363-1fb2b075b655?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxjb3Jwb3JhdGUlMjB0cmFpbmluZyUyMHdvcmtzaG9wfGVufDB8fHx8MTc4MDY1NDQ0NHww&ixlib=rb-4.1.0&q=85",
+        "category": "training_cover",
+        "description": "Projector screen and audience"
+      }
+    ],
+    "empty_states": [
+      {
+        "url": "https://images.unsplash.com/photo-1517842645767-c639042777db?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwyfHxoYW5kd3JpdHRlbiUyMG5vdGVzJTIwbWVldGluZ3xlbnwwfHx8fDE3ODA2NTQ0NDR8MA&ixlib=rb-4.1.0&q=85",
+        "category": "ocr_upload_placeholder",
+        "description": "Notebook and pen for handwritten notes OCR feature"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1605256585681-455837661b18?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzNTl8MHwxfHNlYXJjaHwxfHxoYW5kd3JpdHRlbiUyMG5vdGVzJTIwbWVldGluZ3xlbnwwfHx8fDE3ODA2NTQ0NDR8MA&ixlib=rb-4.1.0&q=85",
+        "category": "ocr_upload_placeholder",
+        "description": "Writing on paper for notes"
+      }
+    ]
+  },
+  "specific_pages": {
+    "dashboard": "Overview of KPIs (Total Trainings, Upcoming Logistics, Pending Reports). 'Control Room' grid layout.",
+    "customers_page": "CRM table layout, bulk import via Excel/Word drag-and-drop zone at the top. Dense table with inline actions.",
+    "training_plans": "Listings of trainings fetched from enr.com.tr and internal ones. Sub-modules for 'Araç-gereç', 'Ulaşım/Konum', and 'Konaklama'.",
+    "ocr_analysis": "Split view: Left side image upload/preview, Right side extracted text and AI generated structured report (Eğitim Bilgileri, Seminerin Amacı, Eğitim İçeriği ve Çıktılar, Konu Başlıkları, Son Söz)."
+  },
+  "testing": {
+    "data_testid_rule": "All interactive and key informational elements MUST include a `data-testid` attribute (e.g., `data-testid='login-submit-button'`, `data-testid='customer-table-row'`)."
+  },
+  "accessibility": {
+    "contrast": "APCA contrast minimum 4.5:1. Primary and secondary colors must have 3:1 contrast against background.",
+    "focus": "All interactive elements must have visible focus rings: `focus:ring-2 focus:ring-offset-2 focus:ring-[#0A2540]`."
+  },
+  "instructions_to_main_agent": [
+    "Ensure all UI text is in Turkish, matching the E&R corporate vocabulary.",
+    "Use pure HTML and Tailwind CSS for the foundational layouts, maintaining the grid structures.",
+    "Rely heavily on Shadcn UI components for complex interactions like Tables, Forms, Dialogs, Dropdowns.",
+    "Override default Shadcn border-radius with `rounded-none` or `rounded-sm` to maintain the Swiss/Authoritative look.",
+    "Implement the 'OCR' functionality by capturing a photo via HTML5 file input (`accept='image/*' capture='environment'`) and providing a mocked/API-based AI extraction layout.",
+    "Always use the provided image URLs in this JSON; never use dummy image placeholders.",
+    "For file structure: The repository is configured to use JavaScript (.js/.jsx), not TypeScript. Adjust implementations accordingly."
+  ]
+}
